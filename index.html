@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pizza Sud - La vraie Pizza Artisanale faite sous vos yeux à Colomiers. Des recettes sincères et des produits d'exception.">
+    <title>Pizza Sud | Pizzeria Artisanale à Colomiers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo-wrapper">
+                <a href="index.html">
+                    <img src="assets/images/logo.png" alt="Pizza Sud" class="logo-img">
+                </a>
+            </div>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#" class="nav-link">Accueil</a></li>
+                    <li><a href="carte.html" class="nav-link">La Carte</a></li>
+                    <li><a href="#histoire" class="nav-link">Notre Histoire</a></li>
+                    <li><a href="#avis" class="nav-link">Avis</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div style="display: flex; align-items: center; gap: 1.5rem;">
+                <a href="#contact" class="btn btn-primary" style="padding: 0.6rem 1.8rem;">Commander</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    La vraie <span class="terracotta">Pizza</span> <span class="olive">Artisanale</span><br>
+                    faite sous vos yeux !
+                </h1>
+                <p class="hero-desc">Des recettes sincères, des produits d'exception et l'huile d'olive au cœur de notre savoir-faire.</p>
+                
+                <div class="hero-btns">
+                    <a href="#signature" class="btn btn-primary">Découvrir la carte</a>
+                    <a href="#contact" class="btn btn-secondary">Commander en ligne</a>
+                </div>
+            </div>
+            
+            <div class="hero-image-container">
+                <div class="hero-image-wrapper">
+                    <img src="assets/images/hero_pizza.png" alt="Pizza artisanale premium Pizza Sud" class="hero-img">
+                </div>
+                
+                <div class="badge-circle">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12,2.69l5.66,5.66a8,8 0 1,1-11.31,0z"/>
+                    </svg>
+                    <span>Huile d'olive<br>extra vierge<br>de Tunisie</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Golden fluid accent divider -->
+        <svg class="fluid-accent" viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,96 C280,120 420,40 720,60 C1020,80 1160,120 1440,96 L1440,120 L0,120 Z" fill="#FBF6ED"/>
+            <path d="M0,96 C280,120 420,40 720,60 C1020,80 1160,120 1440,96" stroke="#E8D8C2" stroke-width="2"/>
+        </svg>
+    </section>
+
+    <!-- Signature Creations -->
+    <section class="signature" id="signature">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nos créations<br>Signature</h2>
+                <a href="carte.html" class="btn btn-secondary" style="border-radius: var(--radius-sm);">Voir toute la carte &rarr;</a>
+            </div>
+
+            <div class="pizza-grid">
+                <!-- Card 1: La Tunisienne -->
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_tunisienne.png" alt="Pizza La Tunisienne" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">La Tunisienne</h3>
+                            <span class="pizza-card-price">38 DT</span>
+                        </div>
+                        <p class="pizza-card-desc">Merguez artisanale, harissa douce, poivrons rôtis, olives de Kalamata, oignon rouge, huile d'olive.</p>
+                        <div class="pizza-card-badge">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                            Incontournable
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: La Classica -->
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_classica.png" alt="Pizza La Classica" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">La Classica</h3>
+                            <span class="pizza-card-price">34 DT</span>
+                        </div>
+                        <p class="pizza-card-desc">Tomates San Marzano, fior di latte, basilic frais, origan, huile d'olive extra vierge.</p>
+                        <div class="pizza-card-badge">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/></svg>
+                            Tradition
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: L'Oliviera -->
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_oliviera.png" alt="Pizza L'Oliviera" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">L'Oliviera</h3>
+                            <span class="pizza-card-price">36 DT</span>
+                        </div>
+                        <p class="pizza-card-desc">Crème d'artichaut, courgettes grillées, olives vertes, zestes de citron, huile d'olive & roquette.</p>
+                        <div class="pizza-card-badge">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            Fraîcheur
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notre Histoire -->
+    <section class="history" id="histoire">
+        <!-- Motif SVG Zellige -->
+        <svg class="zellige-motif" viewBox="0 0 100 100" fill="currentColor">
+            <path d="M0,50 L50,0 L100,50 L50,100 Z M50,25 L25,50 L50,75 L75,50 Z"/>
+        </svg>
+
+        <div class="container history-grid">
+            <div class="history-img-wrapper">
+                <img src="assets/images/ambiance_restaurant.png" alt="Intérieur chaleureux Pizza Sud" class="history-img">
+            </div>
+            
+            <div class="history-content">
+                <span class="history-tag">Notre histoire</span>
+                <h2 class="history-title">Une rencontre méditerranéenne</h2>
+                <p class="history-text">Pizza Sud est née d'un voyage et d'une passion. De la tradition napolitaine, nous gardons la pâte lente et le feu de bois. De la Tunisie, nous célébrons la générosité des saveurs, des épices et de notre huile d'olive.</p>
+                <p class="history-text">Ici, chaque pizza raconte une histoire de partage et de soleil.</p>
+                
+                <div class="history-signature">Benvenuti chez nous.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nos Ingrédients -->
+    <section class="ingredients">
+        <div class="container">
+            <h2 class="ingredients-title">Nos ingrédients.<br>Notre exigence.</h2>
+            
+            <div class="ingredients-grid">
+                <!-- Card 1 -->
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                    </div>
+                    <h3>Huile d'olive<br>extra vierge</h3>
+                    <p>Sélectionnée en Tunisie, au fruité généreux.</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+                    </div>
+                    <h3>Tomates mûries<br>au soleil</h3>
+                    <p>Des tomates italiennes gorgées de soleil.</p>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 3c-4.97 0-9 4.03-9 9 0 2.12.74 4.07 1.97 5.61L4.35 19.4c-.39.39-.39 1.02 0 1.41.39.39 1.02.39 1.41 0l1.9-1.9C9.2 19.58 10.56 20 12 20c4.97 0 9-4.03 9-9s-4.03-9-9-9zm0 15c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6z"/></svg>
+                    </div>
+                    <h3>Farine & levain<br>naturel</h3>
+                    <p>Pâte fermentée 24 à 48h pour plus de légèreté.</p>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2zm0 4.12L18.47 19H5.53L12 6.12z"/></svg>
+                    </div>
+                    <h3>Cuisson au<br>feu de bois</h3>
+                    <p>Pour une pâte croustillante et des saveurs uniques.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avis Clients -->
+    <section class="reviews" id="avis">
+        <div class="container">
+            <h2 class="ingredients-title" style="margin-bottom: 4rem;">Ils parlent de nous</h2>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Les pizzas sont délicieuses, l’accueil est chaleureux, le service rapide. Je recommande à 100 %"</p>
+                    <div class="review-details">
+                        <span>Cuisine : 5/5</span> | <span>Service : 5/5</span> | <span>Ambiance : 5/5</span>
+                    </div>
+                    <div class="review-author">Julien Baudet</div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Très bonne pizza avec un accueil plus que chaleureux. Je recommande les yeux fermés."</p>
+                    <div class="review-author">serhat flight</div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Très bonne pizzeria ! Personnel très agréable ! De très bonne pizzas qui rappelle d’excellents souvenirs ! Merci beaucoup !"</p>
+                    <div class="review-details">
+                        <span>Cuisine : 5/5</span> | <span>Service : 5/5</span> | <span>Ambiance : 5/5</span>
+                    </div>
+                    <div class="review-author">Anthonax31770 Ps4</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-cta">
+                <h2 class="footer-cta-title">Envie d'une bonne pizza ?<br>On vous attend !</h2>
+                <a href="tel:+33561300524" class="btn btn-primary" style="background-color: var(--color-white); color: var(--color-terracotta);">05 61 30 05 24</a>
+            </div>
+
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-title">Pizza Sud</h4>
+                    <p>L'excellence partagée entre deux rives méditerranéennes.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Adresse</h4>
+                    <p>12 avenue des Marots</p>
+                    <p>31770 Colomiers, France</p>
+                    <p style="margin-top: 0.5rem;"><a href="tel:+33561300524" style="color: white; text-decoration: underline;">05 61 30 05 24</a></p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Horaires</h4>
+                    <p>Lundi – Samedi</p>
+                    <p>10:30–14:00 / 17:00–22:00</p>
+                    <p>Dimanche</p>
+                    <p>17:00–22:00</p>
+                    <p style="font-size: 0.8rem; opacity: 0.7; margin-top: 0.5rem;">* Les horaires peuvent être modifiés les jours fériés.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m.2 2a3.8 3.8 0 0 0-3.8 3.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H8m4 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9m0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m5.5-.75c0 .41-.34.75-.75.75a.75.75 0 0 1-.75-.75c0-.41.34-.75.75-.75s.75.34.75.75Z"/></svg></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; Pizza Sud 2024 – Tous droits réservés</p>
+                <div>
+                    <a href="#" style="margin-right: 1rem;">Mentions légales</a>
+                    <span>Pizza Artisanale & Généreuse</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

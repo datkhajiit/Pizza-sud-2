@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez la carte de Pizza Sud. Pizzas artisanales cuites sous vos yeux, ingrédients frais et recettes généreuses à Colomiers.">
+    <title>La Carte | Pizza Sud</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .carte-hero {
+            padding: 6rem 0 3rem 0;
+            text-align: center;
+            background-color: var(--color-bg);
+        }
+        .carte-intro {
+            max-width: 700px;
+            margin: 1.5rem auto;
+            color: var(--color-text-muted);
+            font-size: 1.15rem;
+        }
+        .category-section {
+            padding: 3rem 0;
+        }
+        .category-title {
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+            color: var(--color-terracotta);
+        }
+        .category-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background-color: var(--color-olive);
+        }
+        .subcategory-title {
+            font-size: 1.6rem;
+            margin: 2rem 0 1.5rem 0;
+            color: var(--color-olive);
+            font-family: var(--font-sans);
+            font-weight: 600;
+        }
+        .pizza-prices {
+            display: flex;
+            gap: 1rem;
+            font-size: 0.9rem;
+            color: var(--color-text-muted);
+            margin-top: 0.5rem;
+        }
+        .price-tag {
+            background-color: var(--color-bg);
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-weight: 600;
+            color: var(--color-terracotta);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo-wrapper">
+                <a href="index.html">
+                    <img src="assets/images/logo.png" alt="Pizza Sud" class="logo-img">
+                </a>
+            </div>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="carte.html" class="nav-link nav-active-link">La Carte</a></li>
+                    <li><a href="index.html#histoire" class="nav-link">Notre Histoire</a></li>
+                    <li><a href="index.html#avis" class="nav-link">Avis</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div style="display: flex; align-items: center; gap: 1.5rem;">
+                <a href="tel:+33561300524" class="btn btn-primary" style="padding: 0.6rem 1.8rem;">Appeler</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Carte Hero -->
+    <section class="carte-hero">
+        <div class="container">
+            <h1 class="hero-title" style="font-size: clamp(2.5rem, 5vw, 3.5rem);">La Carte Pizza Sud</h1>
+            <p class="carte-intro">Nos pizzas artisanales, préparées sous vos yeux, entre tradition italienne et générosité méditerranéenne.</p>
+            <a href="index.html" class="btn btn-secondary">&larr; Retour à l'accueil</a>
+        </div>
+    </section>
+
+    <!-- Pizzas Base Tomate -->
+    <section class="category-section">
+        <div class="container">
+            <h2 class="category-title">Nos pizzas à base de tomates</h2>
+            
+            <h3 class="subcategory-title">Les Traditionnelles</h3>
+            <div class="pizza-grid">
+                
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Capricieuse" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Capricieuse</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, champignons.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">7,30 €</span></span>
+                            <span>Sénior: <span class="price-tag">9,90 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Sicilienne" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Sicilienne</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, anchois, câpres, herbes de Provence.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">8,20 €</span></span>
+                            <span>Sénior: <span class="price-tag">10,90 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Margarita" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Margarita</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, jambon.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">7,90 €</span></span>
+                            <span>Sénior: <span class="price-tag">10,90 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_cheese.png" alt="Pizza Chèvre" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Chèvre</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, chèvre, miel (facultatif).</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">8,20 €</span></span>
+                            <span>Sénior: <span class="price-tag">11,20 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_classica.png" alt="Pizza Reine" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Reine</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, champignons, jambon.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">8,20 €</span></span>
+                            <span>Sénior: <span class="price-tag">11,20 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Orientale" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Orientale</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, merguez, oignons, poivrons.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,10 €</span></span>
+                            <span>Sénior: <span class="price-tag">11,90 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Mogret" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Mogret</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, magret.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,20 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,10 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Neptune" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Neptune</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, oignons, thon.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,10 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,20 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_veggie.png" alt="Pizza 4 Saisons" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">4 Saisons</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, cœur d'artichaut, oignons, poivrons, champignons.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,10 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,20 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Royale" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Royale</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, chorizo, jambon.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,10 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,20 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Calzone" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Calzone</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, œuf, oignons, poivrons, viande hachée.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,40 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,30 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Marina" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Marina</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, crevettes, crustacés, fruits de mer.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,40 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,80 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_cheese.png" alt="Pizza 4 Fromages" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">4 Fromages</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, chèvre, fromage bleu, persillade, mozzarella.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,40 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,70 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza du chef" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Pizza du chef</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, champignons, chorizo, jambon, lardons.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,60 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,90 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <h3 class="subcategory-title">Les Spécialités Maison</h3>
+            <div class="pizza-grid">
+                
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Spéciale Sicilienne" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Spéciale Sicilienne</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, anchois, câpres, herbes de Provence, oignons, olives, poivrons.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,20 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,70 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_oliviera.png" alt="Pizza Aziza" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Aziza</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, ail frais, huile d'olive, mozzarella, oignons.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,20 €</span></span>
+                            <span>Sénior: <span class="price-tag">11,90 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_tunisienne.png" alt="Pizza Pizza Sud" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Pizza Sud</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, chorizo, merguez, mozzarella, oignons.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,40 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,90 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Spéciale Aziza" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Spéciale Aziza</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, ail frais, huile d'olive, mozzarella, oignons, viande hachée.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,60 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,90 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Spéciale Neptune" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Spéciale Neptune</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, œuf, oignons, poivrons, thon.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,60 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,90 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Marina Rosée" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Marina Rosée</h3>
+                        </div>
+                        <p class="pizza-card-desc">Sauce rosée, emmental, crevettes, crustacés, fruits de mer.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,90 €</span></span>
+                            <span>Sénior: <span class="price-tag">13,20 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_cheese.png" alt="Pizza Sp. Auvergnate Rosée" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Sp. Auvergnate Rosée</h3>
+                        </div>
+                        <p class="pizza-card-desc">Sauce rosée, champignons, fromage bleu, persillade, œuf battu.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,90 €</span></span>
+                            <span>Sénior: <span class="price-tag">13,40 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Campagnarde" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Campagnarde</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, champignons, lardons, oignons, poivrons.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,40 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,90 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Paysanne" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Paysanne</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate ou crème fraîche, dinde, emmental, pommes de terre, persil.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,90 €</span></span>
+                            <span>Sénior: <span class="price-tag">13,30 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Pizzas Base Crème -->
+    <section class="category-section" style="background-color: #F7F0E4;">
+        <div class="container">
+            <h2 class="category-title">Nos pizzas à base de crème fraîche</h2>
+            
+            <h3 class="subcategory-title">Les Traditionnelles</h3>
+            <div class="pizza-grid">
+                
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Forestière" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Forestière</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, emmental, champignons.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">7,90 €</span></span>
+                            <span>Sénior: <span class="price-tag">10,90 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_cheese.png" alt="Pizza Auvergnate" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Auvergnate</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, emmental, fromage bleu, persillade.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">8,90 €</span></span>
+                            <span>Sénior: <span class="price-tag">11,40 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Nordique" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Nordique</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, emmental, saumon.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,50 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,70 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Alsacienne" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Alsacienne</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, emmental, champignons, lardons.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,50 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,50 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_cheese.png" alt="Pizza Fromagio" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Fromagio</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, jambon, emmental, camembert.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,50 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,90 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Gersoise" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Gersoise</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, emmental, magret, champignons, pommes de terre, persil.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,90 €</span></span>
+                            <span>Sénior: <span class="price-tag">13,50 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <h3 class="subcategory-title">Les Spécialités Maison</h3>
+            <div class="pizza-grid">
+                
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Popeye" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Popeye</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, emmental, épinards, saumon.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">10,50 €</span></span>
+                            <span>Sénior: <span class="price-tag">13,50 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Exotique" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Exotique</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, emmental, ananas, jambon.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,80 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,80 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_cheese.png" alt="Pizza Sp. Auvergnate" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Sp. Auvergnate</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, emmental, champignons, fromage bleu persillade, œuf battu.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,80 €</span></span>
+                            <span>Sénior: <span class="price-tag">12,90 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Lorenzo" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Lorenzo</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, emmental, dinde, bleu, oignons.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,90 €</span></span>
+                            <span>Sénior: <span class="price-tag">13,50 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Pizza de la Casa" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Pizza de la Casa</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, emmental, champignons, chèvre, jambon.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,90 €</span></span>
+                            <span>Sénior: <span class="price-tag">13,50 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_cheese.png" alt="Pizza Cappellari" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Cappellari</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, emmental, fromage bleu persillade, lardons, oignons.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">10,20 €</span></span>
+                            <span>Sénior: <span class="price-tag">13,20 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Fermière" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Fermière</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, emmental, lardons, oignons, champignons, pommes de terre.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">10,40 €</span></span>
+                            <span>Sénior: <span class="price-tag">13,50 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Reblochonne" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Reblochonne</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, emmental, lardons, pommes de terre, oignons, Reblochon.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">10,90 €</span></span>
+                            <span>Sénior: <span class="price-tag">14,90 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Kebab" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Kebab</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème, mozzarella, kebab, oignons, emmental, sauce blanche.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">9,90 €</span></span>
+                            <span>Sénior: <span class="price-tag">13,90 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Les Incontournables -->
+    <section class="category-section">
+        <div class="container">
+            <h2 class="category-title">Les Incontournables</h2>
+            <div class="pizza-grid">
+                
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Indienne" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Indienne</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, poulet, oignons, poivrons, curry, emmental.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">11,10 €</span></span>
+                            <span>Sénior: <span class="price-tag">14,40 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_cheese.png" alt="Pizza Dolce Vita" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Dolce Vita</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, confiture de figues, emmental, chèvre, noix, figues, magret fumé, estragon.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">11,30 €</span></span>
+                            <span>Sénior: <span class="price-tag">16,50 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_veggie.png" alt="Pizza Provençale" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Provençale</h3>
+                        </div>
+                        <p class="pizza-card-desc">Tomate, emmental, artichauts, poivrons, oignons, tomate fraîche, aubergines, mozzarella, persillade, olive.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">10,90 €</span></span>
+                            <span>Sénior: <span class="price-tag">14,50 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza Flamiche" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Flamiche</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, emmental, jambon, lardons, champignons, mozzarella, persillade.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">10,50 €</span></span>
+                            <span>Sénior: <span class="price-tag">14,50 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pizza-card">
+                    <img src="assets/images/pizza_wood_fire.png" alt="Pizza César" class="pizza-card-img">
+                    <div class="pizza-card-content">
+                        <div class="pizza-card-header">
+                            <h3 class="pizza-card-title">Pizza César</h3>
+                        </div>
+                        <p class="pizza-card-desc">Crème fraîche, sauce barbecue, viande hachée, pommes de terre, oignons, emmental.</p>
+                        <div class="pizza-prices">
+                            <span>Junior: <span class="price-tag">10,70 €</span></span>
+                            <span>Sénior: <span class="price-tag">14,60 €</span></span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-cta">
+                <h2 class="footer-cta-title">Envie d'une bonne pizza ?<br>On vous attend !</h2>
+                <a href="tel:+33561300524" class="btn btn-primary" style="background-color: var(--color-white); color: var(--color-terracotta);">05 61 30 05 24</a>
+            </div>
+
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-title">Pizza Sud</h4>
+                    <p>L'excellence partagée entre deux rives méditerranéennes.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Adresse</h4>
+                    <p>12 avenue des Marots</p>
+                    <p>31770 Colomiers, France</p>
+                    <p style="margin-top: 0.5rem;"><a href="tel:+33561300524" style="color: white; text-decoration: underline;">05 61 30 05 24</a></p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Horaires</h4>
+                    <p>Lundi – Samedi</p>
+                    <p>10:30–14:00 / 17:00–22:00</p>
+                    <p>Dimanche</p>
+                    <p>17:00–22:00</p>
+                    <p style="font-size: 0.8rem; opacity: 0.7; margin-top: 0.5rem;">* Les horaires peuvent être modifiés les jours fériés.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m.2 2a3.8 3.8 0 0 0-3.8 3.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H8m4 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9m0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m5.5-.75c0 .41-.34.75-.75.75a.75.75 0 0 1-.75-.75c0-.41.34-.75.75-.75s.75.34.75.75Z"/></svg></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; Pizza Sud 2024 – Tous droits réservés</p>
+                <div>
+                    <a href="#" style="margin-right: 1rem;">Mentions légales</a>
+                    <span>Pizza Artisanale & Généreuse</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
